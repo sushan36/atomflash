@@ -1,0 +1,25 @@
+/* Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+    color: white;
+    margin: 0;
+    padding: 0;
+
+}
+/* Title*/
+h1 {
+    margin-top: 60px;
+    font-size: 40px;
+    letter-spacing: 40px;
+
+}
+
+/* Flashcard*/
+.card{
+    width: 320px;
+    height: 180px;
+    
+
+}
